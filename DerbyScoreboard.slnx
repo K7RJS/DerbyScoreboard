@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Scoreboard.Core/Scoreboard.Core.csproj" />
+    <Project Path="src/Scoreboard.Server/Scoreboard.Server.csproj" />
+  </Folder>
+  <Folder Name="/src/Scoreboard.Contracts/">
+    <Project Path="src/Scoreboard.Contracts/DerbyScoreboard.Contracts.csproj" />
+  </Folder>
+</Solution>
